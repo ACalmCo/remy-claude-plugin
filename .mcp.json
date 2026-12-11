@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "remy": {
+      "type": "http",
+      "url": "https://app.useremy.ai/mcp"
+    }
+  }
+}
