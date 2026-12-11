@@ -47,7 +47,9 @@ Suggested setting: `phone-393` for a mobile checkout question. Add desktop only 
 
 **Stop when:** Die Vorschau erscheint oder der nächste Schritt verlangt Kontaktdaten oder das Absenden einer Anfrage. Keine echten Daten eingeben, keine Anfrage senden und keinen Termin buchen.
 
-If the actual goal is to **test delivery of a lead**, clarify authority and environment first. Only with approval, replace the no-submit route and stop with a narrow staging-only instruction, for example: “On the staging contact form only, use the test name `Example Visitor`, address `visitor@example.invalid` and message `Form review`. Submit one test lead. Stop at confirmation; do not retry if delivery is unclear.” Don't append this to a brief that still forbids submission.
+If the actual goal is to **test delivery of a lead**, clarify authority and environment first. Never use real data. If the form requires an email address, wait for the user to supply an approved test address before composing the final brief. Include that address in the Path.
+
+Only with approval, replace the no-submit route and stop with a narrow staging-only instruction, for example: “On the staging contact form only, use the test name `Example Visitor` and message `Form review`. Submit one test lead. Stop at confirmation; do not retry if delivery is unclear.” Don't append this to a brief that still forbids submission.
 
 ## Figma click-dummy: a mocked booking is meant to finish
 
@@ -64,7 +66,7 @@ If the actual goal is to **test delivery of a lead**, clarify authority and envi
 
 **Stop when:** The mock ends, loops back or is clearly stuck. Stay inside the prototype; never continue into a live booking site.
 
-Use the supplied `figma.com/proto/...` link as `startUrl`; choose `phone-393` for a phone frame, or the matching laptop profile for a desktop frame.
+Use the supplied Figma prototype link as `startUrl`; choose `phone-393` for a phone frame, or the matching laptop profile for a desktop frame.
 
 ## Static screenshots: review what is visible
 
