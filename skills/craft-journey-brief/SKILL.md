@@ -9,7 +9,7 @@ Start with the visitor's decision, not a list of things to audit. If the request
 
 ## Ground the draft
 
-- If connected, use `whoami` for the selected team and scopes, then `list_domains` and `list_journeys` filtered by `domainId`. Match by homepage and purpose, not just title. If ambiguous, let the user choose the domain, existing journey, or a new one. For an edit, read `get_journey` with `includeRuns: false` before drafting.
+- If connected, use `whoami` for the selected team and scopes, then `list_domains` and `list_journeys` filtered by `domainId`. Match by home page and purpose, not just title. If ambiguous, let the user choose the domain, existing journey, or a new one. For an edit, read `get_journey` with `includeRuns: false` before drafting.
 - Read `list_domain_personas` and `list_domain_lenses` for that domain. Use actual names and assigned group/member pack IDs, not inferred ones. If disconnected, draft from what the user supplies; label unverified settings, don't invent IDs or claim to have visited a page. Reconcile with Remy before offering to save.
 - Identify source, visitor, one intended outcome and anything the agent must enter. Ask only for missing facts that would change the route, safety or evidence. Write the brief in the page language unless asked otherwise.
 
@@ -23,7 +23,7 @@ Start with the visitor's decision, not a list of things to audit. If the request
 
 **Stop when:** Name the observable end state, then explicit prohibitions. On live sites, default to the last reversible step before purchasing, payment, booking, real personal data, login, account creation or submission. Inspection and preparatory filling need no special permission. If the user explicitly authorizes a persistent change, put the precise action, test environment/data and limit **in the description**. Use dedicated test access, never pasted secrets. Negative constraints win; if permission is ambiguous, stop or clarify.
 
-**Change the route for the source:** For `figma.com/proto/...`, use a URL source and match the viewport to the frame. Traverse the entire mock, including simulated submission and confirmation. Pick offered options instead of typing; scroll clipped frames, click blank spots to flash hotspots, and check required boxes. Stop at the prototype end, loop or clear dead end; don't follow it into a live commitment. For static images, use **Goal** (what the viewer needs to understand) and **Focus on** only. The review is observe-only: no navigation, typing, transitions or submission to verify.
+**Change the route for the source:** For a Figma prototype, use the prototype link as the URL source and match the viewport to the frame. Traverse the entire mock, including simulated submission and confirmation. Pick offered options instead of typing; scroll clipped frames, click blank spots to flash hotspots, and check required boxes. Stop at the prototype end, loop or clear dead end; don't follow it into a live commitment. For static images, use **Goal** (what the viewer needs to understand) and **Focus on** only. The review is observe-only: no navigation, typing, transitions or submission to verify.
 
 See [brief patterns](references/brief-patterns.md) for worked briefs, rewrites and the compiler checklist.
 
@@ -31,7 +31,7 @@ See [brief patterns](references/brief-patterns.md) for worked briefs, rewrites a
 
 | Setting | What to show or preserve |
 | --- | --- |
-| Target | Team, domain, new vs existing journey, title (1–255 characters). For URL sources, use a complete HTTP(S) `startUrl` or the domain homepage. |
+| Target | Team, domain, new vs existing journey, title (1–255 characters). For URL sources, use a complete HTTP(S) `startUrl` or the domain home page. |
 | Screens | `sourceKind: "images"` needs 1–25 **ordered** `imageIds` already uploaded to this domain. Ask the user for these; no upload tool. Omit `startUrl`. Images are on-demand. |
 | Viewport | `laptop-1280` (default, 1280×1080), `laptop-1440` (1440×1080), `phone-393` (393×727). One run per selected profile; don't multiply profiles without a reason. |
 | Perspective | At most one catalog persona: exact string or single-item array. Never split on commas. It changes how evidence is evaluated, not run count, inputs or permissions. |
